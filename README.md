@@ -23,8 +23,8 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://github.com/your-username/your-repo-name)
-- Live Site URL: [Add live site URL here](https://your-username.github.io/your-repo-name/)
+- Solution URL: https://github.com/MAARYOH/QR-code.git
+- Live Site URL: https://maaryoh.github.io/QR-code/
 
 ## My process
 
@@ -51,8 +51,8 @@ Working on this challenge helped me practice setting up a clean project workflow
         Improve your front-end skills by building projects
       </h1>
       <p class="content__text">
-        Scan the QR code to visit Frontend Mentor and take your coding
-        skills to the next level
+        Scan the QR code to visit Frontend Mentor and take your coding skills to
+        the next level
       </p>
     </div>
   </div>
@@ -93,5 +93,5 @@ In future challenges, I want to continue practicing responsive layouts, CSS Grid
 
 ## Author
 
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- GitHub - [@yourusername](https://github.com/yourusername)
+- Frontend Mentor - @MAARYOH
+- GitHub - @MAARYOH
